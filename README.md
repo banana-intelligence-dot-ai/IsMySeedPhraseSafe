@@ -24,7 +24,7 @@ Be careful with anyone who offers to recover your money or asks for your phrase.
 
 ## The one time you do use it
 
-You need your seed phrase to restore your own wallet, on your hardware wallet or in the wallet's official app. Support staff, websites, and people who message you never need it.
+You need your seed phrase to restore your own wallet, on your hardware wallet or in the wallet's official app. Fake wallet apps exist, so type the wallet maker's web address yourself and get the app from there, not from an ad, a search result, or a message. Support staff, websites, and people who message you never need it.
 
 Learn more from the wallet makers: [Ledger](https://support.ledger.com/article/how-to-protect-your-secret-recovery-phrase-from-natural-disasters), [MetaMask](https://support.metamask.com/start/user-guide-secret-recovery-phrase-password-and-private-keys/), and [Trezor](https://trezor.io/support).
 
@@ -37,7 +37,7 @@ git clone https://github.com/banana-intelligence-dot-ai/IsMySeedPhraseSafe
 cd IsMySeedPhraseSafe
 ```
 
-Open `index.html` in your browser and type a made-up word in the box. You should see the warning.
+Open `index.html` in your browser and type a made-up word, such as `banana`, in the box. You should see the warning.
 
 The page has no tracking, and its code never sends or saves what you type. You can read all of it in [`script.js`](script.js).
 
