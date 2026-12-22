@@ -3,7 +3,6 @@ Allow: /
 Disallow: /assets/
 
 # Sitemap location
-Sitemap: https://ismyseedphrasesafe.com/sitemap.xml
 
 # Crawl-delay for respectful crawling
 Crawl-delay: 1
